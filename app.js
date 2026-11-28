@@ -165,7 +165,8 @@ function abrir(id) {
     const li = document.createElement('li');
     const s = document.createElement('strong');
     s.textContent = c.nome;
-    li.append(s, ` — ${c.colecao} ${c.numero} (${c.idioma})`);
+    if (c.colecao) li.append(s, ` — ${c.colecao} ${c.numero} (${c.idioma})`);
+    else li.append(s, ' — detalhes da carta por registar');
     lista.append(li);
   }
   atualizarDetalhe();

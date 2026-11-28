@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-18",
+ "atualizado": "2026-11-28",
  "cartas": [
   {
    "pokemon": 25,
@@ -406,6 +406,226 @@
    "colecao": "SFA",
    "numero": "004/064",
    "idioma": "EN"
+  },
+  {
+   "pokemon": 5,
+   "nome": "Charmeleon"
+  },
+  {
+   "pokemon": 10,
+   "nome": "Caterpie"
+  },
+  {
+   "pokemon": 12,
+   "nome": "Butterfree"
+  },
+  {
+   "pokemon": 13,
+   "nome": "Weedle"
+  },
+  {
+   "pokemon": 15,
+   "nome": "Beedrill"
+  },
+  {
+   "pokemon": 16,
+   "nome": "Pidgey"
+  },
+  {
+   "pokemon": 19,
+   "nome": "Rattata"
+  },
+  {
+   "pokemon": 20,
+   "nome": "Raticate"
+  },
+  {
+   "pokemon": 21,
+   "nome": "Spearow"
+  },
+  {
+   "pokemon": 23,
+   "nome": "Ekans"
+  },
+  {
+   "pokemon": 28,
+   "nome": "Sandslash"
+  },
+  {
+   "pokemon": 29,
+   "nome": "Nidoran♀"
+  },
+  {
+   "pokemon": 30,
+   "nome": "Nidorina"
+  },
+  {
+   "pokemon": 31,
+   "nome": "Nidoqueen"
+  },
+  {
+   "pokemon": 36,
+   "nome": "Clefable"
+  },
+  {
+   "pokemon": 38,
+   "nome": "Ninetales"
+  },
+  {
+   "pokemon": 46,
+   "nome": "Paras"
+  },
+  {
+   "pokemon": 48,
+   "nome": "Venonat"
+  },
+  {
+   "pokemon": 50,
+   "nome": "Diglett"
+  },
+  {
+   "pokemon": 51,
+   "nome": "Dugtrio"
+  },
+  {
+   "pokemon": 53,
+   "nome": "Persian"
+  },
+  {
+   "pokemon": 54,
+   "nome": "Psyduck"
+  },
+  {
+   "pokemon": 55,
+   "nome": "Golduck"
+  },
+  {
+   "pokemon": 56,
+   "nome": "Mankey"
+  },
+  {
+   "pokemon": 57,
+   "nome": "Primeape"
+  },
+  {
+   "pokemon": 58,
+   "nome": "Growlithe"
+  },
+  {
+   "pokemon": 60,
+   "nome": "Poliwag"
+  },
+  {
+   "pokemon": 62,
+   "nome": "Poliwrath"
+  },
+  {
+   "pokemon": 67,
+   "nome": "Machoke"
+  },
+  {
+   "pokemon": 69,
+   "nome": "Bellsprout"
+  },
+  {
+   "pokemon": 71,
+   "nome": "Victreebel"
+  },
+  {
+   "pokemon": 72,
+   "nome": "Tentacool"
+  },
+  {
+   "pokemon": 75,
+   "nome": "Graveler"
+  },
+  {
+   "pokemon": 77,
+   "nome": "Ponyta"
+  },
+  {
+   "pokemon": 78,
+   "nome": "Rapidash"
+  },
+  {
+   "pokemon": 79,
+   "nome": "Slowpoke"
+  },
+  {
+   "pokemon": 80,
+   "nome": "Slowbro"
+  },
+  {
+   "pokemon": 83,
+   "nome": "Farfetch'd"
+  },
+  {
+   "pokemon": 86,
+   "nome": "Seel"
+  },
+  {
+   "pokemon": 88,
+   "nome": "Grimer"
+  },
+  {
+   "pokemon": 92,
+   "nome": "Gastly"
+  },
+  {
+   "pokemon": 95,
+   "nome": "Onix"
+  },
+  {
+   "pokemon": 98,
+   "nome": "Krabby"
+  },
+  {
+   "pokemon": 103,
+   "nome": "Exeggutor"
+  },
+  {
+   "pokemon": 104,
+   "nome": "Cubone"
+  },
+  {
+   "pokemon": 106,
+   "nome": "Hitmonlee"
+  },
+  {
+   "pokemon": 109,
+   "nome": "Koffing"
+  },
+  {
+   "pokemon": 111,
+   "nome": "Rhyhorn"
+  },
+  {
+   "pokemon": 113,
+   "nome": "Chansey"
+  },
+  {
+   "pokemon": 116,
+   "nome": "Horsea"
+  },
+  {
+   "pokemon": 119,
+   "nome": "Seaking"
+  },
+  {
+   "pokemon": 120,
+   "nome": "Staryu"
+  },
+  {
+   "pokemon": 127,
+   "nome": "Pinsir"
+  },
+  {
+   "pokemon": 129,
+   "nome": "Magikarp"
+  },
+  {
+   "pokemon": 131,
+   "nome": "Lapras"
   }
  ]
 }
