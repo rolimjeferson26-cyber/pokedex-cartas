@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28",
+ "atualizado": "2026-12-03",
  "cartas": [
   {
    "pokemon": 25,
@@ -626,6 +626,194 @@
   {
    "pokemon": 131,
    "nome": "Lapras"
+  },
+  {
+   "pokemon": 2,
+   "nome": "Ivysaur"
+  },
+  {
+   "pokemon": 8,
+   "nome": "Wartortle"
+  },
+  {
+   "pokemon": 11,
+   "nome": "Metapod"
+  },
+  {
+   "pokemon": 14,
+   "nome": "Kakuna"
+  },
+  {
+   "pokemon": 17,
+   "nome": "Pidgeotto"
+  },
+  {
+   "pokemon": 18,
+   "nome": "Pidgeot"
+  },
+  {
+   "pokemon": 22,
+   "nome": "Fearow"
+  },
+  {
+   "pokemon": 33,
+   "nome": "Nidorino"
+  },
+  {
+   "pokemon": 37,
+   "nome": "Vulpix"
+  },
+  {
+   "pokemon": 41,
+   "nome": "Zubat"
+  },
+  {
+   "pokemon": 42,
+   "nome": "Golbat"
+  },
+  {
+   "pokemon": 47,
+   "nome": "Parasect"
+  },
+  {
+   "pokemon": 49,
+   "nome": "Venomoth"
+  },
+  {
+   "pokemon": 59,
+   "nome": "Arcanine"
+  },
+  {
+   "pokemon": 63,
+   "nome": "Abra"
+  },
+  {
+   "pokemon": 66,
+   "nome": "Machop"
+  },
+  {
+   "pokemon": 70,
+   "nome": "Weepinbell"
+  },
+  {
+   "pokemon": 73,
+   "nome": "Tentacruel"
+  },
+  {
+   "pokemon": 74,
+   "nome": "Geodude"
+  },
+  {
+   "pokemon": 81,
+   "nome": "Magnemite"
+  },
+  {
+   "pokemon": 82,
+   "nome": "Magneton"
+  },
+  {
+   "pokemon": 84,
+   "nome": "Doduo"
+  },
+  {
+   "pokemon": 89,
+   "nome": "Muk"
+  },
+  {
+   "pokemon": 90,
+   "nome": "Shellder"
+  },
+  {
+   "pokemon": 91,
+   "nome": "Cloyster"
+  },
+  {
+   "pokemon": 94,
+   "nome": "Gengar"
+  },
+  {
+   "pokemon": 96,
+   "nome": "Drowzee"
+  },
+  {
+   "pokemon": 99,
+   "nome": "Kingler"
+  },
+  {
+   "pokemon": 100,
+   "nome": "Voltorb"
+  },
+  {
+   "pokemon": 101,
+   "nome": "Electrode"
+  },
+  {
+   "pokemon": 107,
+   "nome": "Hitmonchan"
+  },
+  {
+   "pokemon": 108,
+   "nome": "Lickitung"
+  },
+  {
+   "pokemon": 112,
+   "nome": "Rhydon"
+  },
+  {
+   "pokemon": 114,
+   "nome": "Tangela"
+  },
+  {
+   "pokemon": 115,
+   "nome": "Kangaskhan"
+  },
+  {
+   "pokemon": 117,
+   "nome": "Seadra"
+  },
+  {
+   "pokemon": 118,
+   "nome": "Goldeen"
+  },
+  {
+   "pokemon": 123,
+   "nome": "Scyther"
+  },
+  {
+   "pokemon": 125,
+   "nome": "Electabuzz"
+  },
+  {
+   "pokemon": 126,
+   "nome": "Magmar"
+  },
+  {
+   "pokemon": 128,
+   "nome": "Tauros"
+  },
+  {
+   "pokemon": 137,
+   "nome": "Porygon"
+  },
+  {
+   "pokemon": 138,
+   "nome": "Omanyte"
+  },
+  {
+   "pokemon": 140,
+   "nome": "Kabuto"
+  },
+  {
+   "pokemon": 143,
+   "nome": "Snorlax"
+  },
+  {
+   "pokemon": 148,
+   "nome": "Dragonair"
+  },
+  {
+   "pokemon": 150,
+   "nome": "Mewtwo"
   }
  ]
 }
