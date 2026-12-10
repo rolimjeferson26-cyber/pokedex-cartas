@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03",
+ "atualizado": "2026-12-10",
  "cartas": [
   {
    "pokemon": 25,
@@ -814,6 +814,66 @@
   {
    "pokemon": 150,
    "nome": "Mewtwo"
+  },
+  {
+   "pokemon": 3,
+   "nome": "Venusaur"
+  },
+  {
+   "pokemon": 9,
+   "nome": "Blastoise"
+  },
+  {
+   "pokemon": 24,
+   "nome": "Arbok"
+  },
+  {
+   "pokemon": 26,
+   "nome": "Raichu"
+  },
+  {
+   "pokemon": 32,
+   "nome": "Nidoran♂"
+  },
+  {
+   "pokemon": 35,
+   "nome": "Clefairy"
+  },
+  {
+   "pokemon": 40,
+   "nome": "Wigglytuff"
+  },
+  {
+   "pokemon": 45,
+   "nome": "Vileplume"
+  },
+  {
+   "pokemon": 61,
+   "nome": "Poliwhirl"
+  },
+  {
+   "pokemon": 87,
+   "nome": "Dewgong"
+  },
+  {
+   "pokemon": 110,
+   "nome": "Weezing"
+  },
+  {
+   "pokemon": 121,
+   "nome": "Starmie"
+  },
+  {
+   "pokemon": 122,
+   "nome": "Mr. Mime"
+  },
+  {
+   "pokemon": 130,
+   "nome": "Gyarados"
+  },
+  {
+   "pokemon": 146,
+   "nome": "Moltres"
   }
  ]
 }
